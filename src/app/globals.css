@@ -2120,3 +2120,21 @@ main { overflow: hidden; }
 /* Logo in documentation, about and forge footers */
 .docs-footer-brand { display: inline-flex; align-items: center; gap: 10px; }
 .docs-footer-brand img { display: block; width: 26px; height: 26px; object-fit: contain; }
+
+/* TESTING LAB */
+.lab-hero { padding-top: 90px; padding-bottom: 50px; }
+.lab-hero h1 { font-size: clamp(40px, 6vw, 68px); line-height: 1.05; letter-spacing: -.05em; margin: 22px 0; }
+.lab-hero p { max-width: 560px; color: var(--muted); font-size: 14px; line-height: 1.9; margin: 0 0 24px; }
+.lab-entry {
+  display: grid; grid-template-columns: 1.2fr 1fr; gap: 48px; padding: 32px;
+  border: 1px solid #ffffff12; background: linear-gradient(145deg, #141c26, #0d1219);
+}
+.lab-entry h2 { font-size: 32px; letter-spacing: -.04em; margin: 10px 0; }
+.lab-entry p { color: var(--muted); font-size: 13px; line-height: 1.8; }
+.lab-entry .product-card-bottom { margin-top: 0; padding-top: 10px; }
+.lab-list { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 14px; }
+.lab-list li { color: var(--muted); font-size: 12px; line-height: 1.7; padding-bottom: 14px; border-bottom: 1px solid var(--line); }
+.lab-list code { color: var(--green); font-size: 12px; }
+.lab-limits { color: #788391; }
+.lab-attribution { color: #788391; font-size: 10px; letter-spacing: .1em; margin: 18px 0 90px; }
+@media (max-width: 800px) { .lab-entry { grid-template-columns: 1fr; gap: 28px; padding: 22px; } }

@@ -63,7 +63,7 @@ const layers = [
     name: "PHORVA TESTING LAB",
     tag: "EXPERIMENTATION & FEEDBACK",
     description:
-      "A planned collaborative environment for product testing, structured feedback and responsible improvement.",
+      "An early collaborative environment for product testing, structured feedback and responsible improvement. The first experiment, Holdings Sentinel, is live.",
   },
 ];
 
@@ -126,6 +126,7 @@ export default function Home() {
           <a href="#products">Products</a>
           <a href="/forge">Forge</a>
           <a href="/docs">Docs</a>
+          <a href="/testing-lab">Testing Lab</a>
         </nav>
 
         <a className="header-cta" href="#community">
@@ -387,6 +388,13 @@ export default function Home() {
             responsibly, with appropriate permissions and privacy
             safeguards.
           </p>
+          <p>
+            The Testing Lab has its first experiment: Holdings Sentinel, a
+            Solana wallet monitoring bot that is live on Telegram.
+          </p>
+          <a className="text-link" href="/testing-lab" style={{ marginRight: 24 }}>
+            See the first experiment <span>→</span>
+          </a>
           <a className="text-link" href="/docs">
             Read the ecosystem documentation <span>→</span>
           </a>
